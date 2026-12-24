@@ -1,0 +1,192 @@
+120 Must-Do DSA Questions
+Covering All Major Patterns for Coding Interviews
+Notes by Shubham Soni
+Source post: codersoni (20 November)
+
+============================================================
+Pattern 1: Arrays & Hashing
+============================================================
+1.  Two Sum | Easy
+2.  Contains Duplicate | Easy
+3.  Valid Anagram | Easy
+4.  Group Anagrams | Medium
+5.  Top K Frequent Elements | Medium
+6.  Product of Array Except Self | Medium
+7.  Longest Consecutive Sequence | Medium
+
+============================================================
+Pattern 2: Binary Search
+============================================================
+8.  Binary Search | Easy
+9.  Search a 2D Matrix | Medium
+10. Koko Eating Bananas | Medium
+11. Find Minimum in Rotated Sorted Array | Medium
+12. Search in Rotated Sorted Array | Medium
+13. Time Based Key-Value Store | Medium
+14. Median of Two Sorted Arrays | Hard
+
+============================================================
+Pattern 3: Two Pointers
+============================================================
+15. Valid Palindrome | Easy
+16. Two Sum II - Input Array Is Sorted | Medium
+17. 3Sum | Medium
+18. Container With Most Water | Medium
+19. Trapping Rain Water | Hard
+
+============================================================
+Pattern 4: Stack
+============================================================
+20. Valid Parentheses | Easy
+21. Min Stack | Medium
+22. Evaluate Reverse Polish Notation | Medium
+23. Generate Parentheses | Medium
+24. Daily Temperatures | Medium
+25. Car Fleet | Medium
+26. Largest Rectangle in Histogram | Hard
+
+============================================================
+Pattern 5: Sliding Window
+============================================================
+27. Best Time to Buy and Sell Stock | Easy
+28. Longest Substring Without Repeating Characters | Medium
+29. Longest Repeating Character Replacement | Medium
+30. Permutation in String | Medium
+31. Minimum Window Substring | Hard
+32. Sliding Window Maximum | Hard
+
+============================================================
+Pattern 6: Intervals
+============================================================
+33. Insert Interval | Medium
+34. Merge Intervals | Medium
+35. Non-overlapping Intervals | Medium
+36. Minimum Number of Arrows to Burst Balloons | Medium
+37. Interval List Intersections | Medium
+
+============================================================
+Pattern 7: Greedy
+============================================================
+38. Maximum Subarray | Medium
+39. Jump Game | Medium
+40. Jump Game II | Medium
+41. Gas Station | Medium
+42. Hand of Straights | Medium
+43. Partition Labels | Medium
+
+============================================================
+Pattern 8: Linked List
+============================================================
+44. Reverse Linked List | Easy
+45. Merge Two Sorted Lists | Easy
+46. Linked List Cycle | Easy
+47. Reorder List | Medium
+48. Remove Nth Node From End of List | Medium
+49. Copy List with Random Pointer | Medium
+50. Add Two Numbers | Medium
+51. LRU Cache | Medium
+52. Merge K Sorted Lists | Hard
+53. Reverse Nodes in K-Group | Hard
+
+============================================================
+Pattern 9: Bit Manipulation
+============================================================
+54. Single Number | Easy
+55. Number of 1 Bits | Easy
+56. Counting Bits | Easy
+57. Sum of Two Integers | Medium
+
+============================================================
+Pattern 10: Trees
+============================================================
+58. Invert Binary Tree | Easy
+59. Maximum Depth of Binary Tree | Easy
+60. Diameter of Binary Tree | Easy
+61. Balanced Binary Tree | Easy
+62. Same Tree | Easy
+63. Subtree of Another Tree | Easy
+64. Lowest Common Ancestor of a BST | Medium
+65. Binary Tree Level Order Traversal | Medium
+66. Binary Tree Right Side View | Medium
+67. Count Good Nodes in Binary Tree | Medium
+68. Validate Binary Search Tree | Medium
+69. Kth Smallest Element in a BST | Medium
+70. Construct Binary Tree from Preorder and Inorder | Medium
+71. Binary Tree Maximum Path Sum | Hard
+72. Serialize and Deserialize Binary Tree | Hard
+
+============================================================
+Pattern 11: Heap / Priority Queue
+============================================================
+73. Kth Largest Element in a Stream | Easy
+74. Last Stone Weight | Easy
+75. K Closest Points to Origin | Medium
+76. Kth Largest Element in an Array | Medium
+77. Task Scheduler | Medium
+78. Design Twitter | Medium
+79. Find Median from Data Stream | Hard
+
+============================================================
+Pattern 12: Backtracking
+============================================================
+80. Subsets | Medium
+81. Combination Sum | Medium
+82. Permutations | Medium
+83. Subsets II | Medium
+84. Combination Sum II | Medium
+85. Word Search | Medium
+86. Palindrome Partitioning | Medium
+87. Letter Combinations of a Phone Number | Medium
+88. N-Queens | Hard
+
+============================================================
+Pattern 13: Tries
+============================================================
+89. Implement Trie (Prefix Tree) | Medium
+90. Design Add and Search Words Data Structure | Medium
+91. Word Search II | Hard
+
+============================================================
+Pattern 14: Graphs
+============================================================
+92. Number of Islands | Medium
+93. Clone Graph | Medium
+94. Max Area of Island | Medium
+95. Pacific Atlantic Water Flow | Medium
+96. Surrounded Regions | Medium
+97. Rotting Oranges | Medium
+98. Course Schedule | Medium
+99. Course Schedule II | Medium
+100. Word Ladder | Hard
+
+============================================================
+Pattern 15: Advanced Graphs
+============================================================
+101. Network Delay Time | Medium
+102. Min Cost to Connect All Points | Medium
+103. Cheapest Flights Within K Stops | Medium
+104. Swim in Rising Water | Hard
+105. Reconstruct Itinerary | Hard
+
+============================================================
+Pattern 16: Dynamic Programming - 1D
+============================================================
+106. Climbing Stairs | Easy
+107. Min Cost Climbing Stairs | Easy
+108. House Robber | Medium
+109. House Robber II | Medium
+110. Longest Palindromic Substring | Medium
+111. Palindromic Substrings | Medium
+112. Decode Ways | Medium
+113. Coin Change | Medium
+114. Maximum Product Subarray | Medium
+115. Word Break | Medium
+116. Longest Increasing Subsequence | Medium
+
+============================================================
+Pattern 17: Dynamic Programming - 2D
+============================================================
+117. Unique Paths | Medium
+118. Longest Common Subsequence | Medium
+119. Edit Distance | Medium
+120. Burst Balloons | Hard
